@@ -13,7 +13,7 @@
 
 ## Descripción del proyecto
 
-Videojuego inspirado en *The Legend of Zelda*, desarrollado en Unreal Engine mediante Blueprints. El jugador debe superar tres niveles de exploración, acertijos y plataformas utilizando las mecánicas de **Jump** y **Dash** para completar la aventura.
+Prototipo de videojuego, desarrollado en Unreal Engine mediante Blueprints. El jugador debe superar tres niveles de exploración, acertijos y plataformas utilizando las mecánicas de **Jump** y **Dash** para completar la aventura.
 
 ## Mecánicas implementadas
 
@@ -28,7 +28,7 @@ Videojuego inspirado en *The Legend of Zelda*, desarrollado en Unreal Engine med
 | :--- | :--- |
 | Jump | <kbd>Space</kbd> (Barra espaciadora) |
 | Dash | <kbd>Left Shift</kbd> (Shift izquierdo) |
-| Entregar la llama en el altar | <kbd>Clic derecho</kbd> |
+| Entregar la llama en el altar | <kbd>Clic o "E"</kbd> |
 
 ## Niveles del juego
 
@@ -40,7 +40,7 @@ Videojuego inspirado en *The Legend of Zelda*, desarrollado en Unreal Engine med
 
 ### Sistemas complementarios
 
-- Menú principal, pantallas de carga y pantalla de victoria con retorno al menú.
+- Menú principal, creditos pantallas de carga y pantalla de victoria con retorno al menú.
 - HUD en español con indicadores de coleccionables, vida de la llama y recarga del Dash.
 - Efectos visuales de viento y Dash, pantalla de desbloqueo de habilidad y persistencia de habilidades entre niveles.
 
